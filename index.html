@@ -199,7 +199,7 @@
             return v.lang && v.lang.toLowerCase().indexOf(targetPrefix) === 0;
           });
         if (chosen) u.voice = chosen;
-        u.lang = lang === "fr" ? "fr-FR" : "en -US";
+        u.lang = lang === "fr" ? "fr-FR" : "en-US";
        u.rate = lang === "en" ? 0.95 : 1;
         window.speechSynthesis.speak(u);
       });
