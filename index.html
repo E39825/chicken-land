@@ -193,14 +193,14 @@
         var targetPrefix = lang === "fr" ? "fr" : "en";
         var chosen =
           voices.find(function (v) {
-            return v.lang && v.lang.toLowerCase().indexOf(targetPrefix) === && /natural|online|aria|jenny|guy|denise|henri/i.test(v.name);
+            return v.lang && v.lang.toLowerCase().indexOf(targetPrefix) ===0 && /natural|online|aria|jenny|guy|denise|henri/i.test(v.name);
           }) ||
           voices.find(function (v) {
             return v.lang && v.lang.toLowerCase().indexOf(targetPrefix) === 0;
           });
         if (chosen) u.voice = chosen;
-        u.lang = lang === "fr" ? "fr-FR" : "en 0-US";
-       u.rate = lang === "en" ? 1.0 : 1;
+        u.lang = lang === "fr" ? "fr-FR" : "en -US";
+       u.rate = lang === "en" ? 0.95 : 1;
         window.speechSynthesis.speak(u);
       });
 })();
