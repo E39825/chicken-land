@@ -185,13 +185,24 @@
   }
   btnFr.addEventListener("click", function () { setLang("fr"); });
   btnEn.addEventListener("click", function () { setLang("en"); });
-  btnPlay.addEventListener("click", function () {
-    if (!("speechSynthesis" in window)) return;
-    window.speechSynthesis.cancel();
-    var u = new SpeechSynthesisUtterance(texts[lang]);
-    u.lang = lang === "fr" ? "fr-FR" : "en-US";
-    window.speechSynthesis.speak(u);
-  });
+ btnPlay.addEventListener("click", function () {
+        if (!("speechSynthesis" in window)) return;
+        window.speechSynthesis.cancel();
+        var u = new SpeechSynthesisUtterance(texts[lang]);
+        var voices = window.speechSynthesis.getVoices();
+        var targetPrefix = lang === "fr" ? "fr" : "en";
+        var chosen =
+          voices.find(function (v) {
+            return v.lang && v.lang.toLowerCase().indexOf(targetPrefix) === 0 && /natural|online|aria|jenny|guy|denise|henri/i.test(v.name);
+          }) ||
+          voices.find(function (v) {
+            return v.lang && v.lang.toLowerCase().indexOf(targetPrefix) === 0;
+          });
+        if (chosen) u.voice = chosen;
+        u.lang = lang === "fr" ? "fr-FR" : "en-US";
+        u.rate = lang === "en" ? 0.92 : 1;
+        window.speechSynthesis.speak(u);
+      });
 })();
 </script>
 </body>
