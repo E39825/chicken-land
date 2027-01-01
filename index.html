@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken Land - Yaoundé</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #111;
+        }
+        header {
+            background-color: #006400; /* Vert profond */
+            color: #ffffff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+            letter-spacing: 2px;
+        }
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+        nav {
+            background-color: #000000; /* Noir */
+            display: flex;
+            justify-content: center;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #4CAF50; /* Vert clair au survol */
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #006400;
+            border-bottom: 3px solid #000000;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        h3 {
+            color: #000000;
+            font-size: 1.4em;
+        }
+        p {
+            line-height: 1.6;
+            font-size: 1.1em;
+        }
+        .menu-item {
+            background-color: #f1f1f1;
+            padding: 15px;
+            border-left: 5px solid #006400;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        .btn-whatsapp {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+        }
+        .btn-whatsapp:hover {
+            background-color: #128C7E;
+        }
+        .payment-info {
+            font-style: italic;
+            color: #555;
+            margin-top: 10px;
+        }
+        footer {
+            background-color: #000000;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Chicken Land</h1>
+    <p>Le goût authentique, fondé par Evans</p>
+</header>
+
+<nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#menu">Notre Menu</a>
+    <a href="#offres">Offres</a>
+    <a href="#contact">Service Client</a>
+</nav>
+
+<div class="container">
+    <section id="accueil">
+        <h2>Bienvenue</h2>
+        <p>Installez-vous et laissez-vous emporter par les saveurs de Chicken Land au cœur de Yaoundé. Ici, chaque poulet est préparé avec amour, juste pour votre plus grand plaisir.</p>
+    </section>
+
+    <section id="menu">
+        <h2>Notre Menu</h2>
+        
+        <div class="menu-item">
+            <h3>Le Poulet Camerounais Croustillant</h3>
+            <p>Notre spécialité est marinée dans un mélange d'épices locales intenses, puis frite pour obtenir une peau croustillante et une chair incroyablement juteuse.</p>
+        </div>
+        
+        <div class="menu-item">
+            <h3>Accompagnements</h3>
+            <p>Pour compléter cette offre gourmande, nous vous proposons nos croustillantes frites de pommes ou nos savoureuses frites de plantain dorées à la perfection, qui accompagnent à merveille le poulet.</p>
+        </div>
+    </section>
+
+    <section id="offres">
+        <h2>Nos Offres Exclusives</h2>
+        <p>Profitez de nos offres exclusives : pour chaque trois plats achetés, <strong>un yaourt fait maison ou une boisson chaude vous est offerte</strong>. Et pour accompagner vos moments de détente, découvrez notre sélection de desserts gourmands.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Service Client & Commandes</h2>
+        <p>La satisfaction de nos clients est au cœur de Chicken Land. Nos équipes sont à votre écoute 7 jours sur 7 et s'engagent à répondre à toutes vos demandes ou commandes dans un délai de 30 minutes, pour vous garantir une expérience fluide et gourmande.</p>
+        
+        <p class="payment-info">Règlements simples et rapides par Mobile Money acceptés.</p>
+        
+        <!-- Remplacez le numéro ci-dessous par votre vrai numéro WhatsApp -->
+    <a href="https://wa.me/237640526964?text=Bonjour%20Chicken%20Land,%20je%20souhaite%20passer%20une%20commande." class="btn-whatsapp">Commander sur WhatsApp</a>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 Chicken Land. Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
