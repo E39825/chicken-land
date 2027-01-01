@@ -200,7 +200,7 @@
           });
         if (chosen) u.voice = chosen;
         u.lang = lang === "fr" ? "fr-FR" : "en 0-US";
-        u.rate = lang === "en" ? 0.01 : 1;
+        u.rate = lang === "en" ? 0.95 : 1;
         window.speechSynthesis.speak(u);
       });
 })();
