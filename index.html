@@ -193,7 +193,7 @@
         var targetPrefix = lang === "fr" ? "fr" : "en";
         var chosen =
           voices.find(function (v) {
-            return v.lang && v.lang.toLowerCase().indexOf(targetPrefix) === && /natural|online|aria|jenny|guy|denise|henri/i.test(v.name);
+            return v.lang && v.lang.toLowerCase().indexOf(targetPrefix) ===0 && /natural|online|aria|jenny|guy|denise|henri/i.test(v.name);
           }) ||
           voices.find(function (v) {
             return v.lang && v.lang.toLowerCase().indexOf(targetPrefix) === 0;
